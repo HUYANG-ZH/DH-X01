@@ -1,0 +1,13 @@
+{
+  "name": "webgl-vortex-intro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "check:visual": "node tools/capture-check.mjs"
+  },
+  "dependencies": {
+    "three": "^0.181.2"
+  }
+}

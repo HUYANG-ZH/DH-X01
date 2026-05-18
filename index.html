@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebGL Vortex Intro</title>
+    <style>
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #000;
+      }
+
+      #app {
+        position: fixed;
+        inset: 0;
+        background: #000;
+      }
+
+      .hud {
+        position: fixed;
+        left: 14px;
+        bottom: 12px;
+        z-index: 2;
+        display: grid;
+        gap: 4px;
+        min-width: 180px;
+        padding: 10px 12px;
+        color: rgba(210, 255, 226, 0.86);
+        font: 12px/1.35 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+        background: rgba(0, 0, 0, 0.34);
+        border: 1px solid rgba(120, 255, 180, 0.24);
+        border-radius: 6px;
+        pointer-events: none;
+        text-shadow: 0 0 8px rgba(70, 255, 120, 0.6);
+      }
+
+      .hud[hidden] {
+        display: none;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="hud" id="hud">
+      <div id="hudTime">t 0.00s</div>
+      <div id="hudPhase">phase boot</div>
+      <div id="hudStats">particles 0</div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
